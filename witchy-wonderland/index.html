@@ -234,6 +234,13 @@ footer a{color:var(--silver)}
 }
 @media (max-width:560px){.options,.steps{grid-template-columns:1fr}.colbuy ul{columns:1}.says .quotes{columns:1}}
 </style>
+<!-- Meta Pixel: HPTS (398617939229283) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','398617939229283');fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://buy.stripe.com/"]');if(!a)return;var m={'bJeeVe15ifhZ0eeatqfnO0s':['HPTS Yearly Membership',59],'cNi6oIcO02vde54bxufnO0t':['TMC Yearly Membership',247],'8x26oI4hu1r9gdcgROfnO0u':['MIM Year Pass',444],'bJe4gA9BO1r99OO30YfnO0v':['The Priestess Path Collection',37]};var k=a.href.split('/').pop(),v=m[k]||['Witchy Wonderland',0];fbq('track','InitiateCheckout',{content_name:v[0],value:v[1],currency:'USD'});});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=398617939229283&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 
