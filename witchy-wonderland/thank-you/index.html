@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>You're in · High Priestess Tarot School</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#071226;--snow:#f7f9fc;--frost:#e9eff6;--silver:#c3ccd8;--glow:#f3c77e}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#13294d 0%,var(--night) 70%);color:var(--frost);font-family:Jost,system-ui,sans-serif;font-size:18px;line-height:1.65;display:flex;align-items:center;justify-content:center;padding:48px max(20px,env(safe-area-inset-left)) 48px max(20px,env(safe-area-inset-right))}
+main{width:min(640px,100%);text-align:center}
+.eyebrow{font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--glow);margin:0 0 14px}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(46px,8vw,72px);line-height:1;margin:0 0 18px;color:var(--snow);text-shadow:0 0 40px rgba(243,199,126,.25)}
+.welcome{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(24px,3.4vw,30px);line-height:1.2;color:var(--glow);margin:0 0 28px}
+.card{background:rgba(233,239,246,.06);border:1px solid rgba(195,204,216,.25);border-radius:18px;padding:26px 28px;text-align:left;margin:0 0 26px}
+.card p{margin:0 0 14px}.card p:last-child{margin:0}
+.subject{display:block;margin-top:6px;font-weight:600;color:var(--snow)}
+a{color:var(--glow)}
+.sign{color:var(--silver)}
+.flakes{font-size:22px;letter-spacing:.6em;color:var(--frost);opacity:.7;margin:0 0 22px}
+</style>
+<!-- Meta Pixel: HPTS (398617939229283) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','398617939229283');fbq('track','PageView');
+(function(){
+  var q=new URLSearchParams(location.search),p=q.get('p'),sid=q.get('session_id')||'';
+  var offers={hpts:['High Priestess Tarot School',59,true],tmc:['the Tarot Mastery Circle',247,true],mim:['Magic and Intuition Mastery',444,true],collection:['The Priestess Path Collection',37,false]};
+  var o=offers[p];
+  window.__offer=o;
+  if(!o)return;
+  var key='ww-purchase-'+sid,done=false;
+  try{done=!!sessionStorage.getItem(key)}catch(e){}
+  if(!done){fbq('track','Purchase',{content_name:o[0],value:o[1],currency:'USD'},sid?{eventID:sid}:{});try{sessionStorage.setItem(key,'1')}catch(e){}}
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=398617939229283&ev=PageView&noscript=1"></noscript>
+</head>
+<body>
+<main>
+  <p class="flakes">❄ ✦ ❄</p>
+  <p class="eyebrow">The Witchy Wonderland Sale</p>
+  <h1>You're in!</h1>
+  <p class="welcome" id="welcome">Welcome to High Priestess Tarot School.</p>
+  <div class="card">
+    <p>In the next few minutes you'll get an email from Circle with this subject line:<span class="subject">Sunny has invited you to join the High Priestess Collective community</span></p>
+    <p>Click it to set up your login, and your new spaces will be waiting for you.</p>
+    <p>Already a member of the High Priestess Collective? Your new access is added to your account automatically. <a href="https://www.highpriestessts.com/feed">Log in here</a>.</p>
+    <p id="welcome-email">Your welcome email is on its way too.</p>
+    <p>Don't see the invite after 15 minutes? Check your spam folder, then email support@sunnysink.com and we'll get you in.</p>
+  </div>
+  <p class="sign">Xo, Sunny</p>
+</main>
+<script>
+(function(){var o=window.__offer;if(!o)return;document.getElementById('welcome').textContent='Welcome to '+o[0]+'.';if(!o[2]){var w=document.getElementById('welcome-email');w.parentNode.removeChild(w);}})();
+</script>
+</body>
+</html>
