@@ -39,6 +39,7 @@ a{color:inherit}
 .eyebrow{font-family:Jost;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
 .btn{display:inline-block;background:var(--glow);color:var(--night);text-decoration:none;font-weight:600;padding:16px 30px;border-radius:999px;font-size:17px;box-shadow:0 0 0 1px rgba(255,255,255,.4) inset,0 10px 30px rgba(243,199,126,.35);transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
+.btn.ended,.opt .btn.ended,.opt.tmc .btn.ended{background:transparent;color:inherit;box-shadow:0 0 0 1px currentColor inset;opacity:.6;cursor:default;transform:none}
 .btn.ghost{background:transparent;color:var(--navy);box-shadow:0 0 0 2px var(--navy) inset}
 .fill{background:#fff4d6;border:1px dashed #c08a2c;color:#7a4f0c;padding:1px 6px;border-radius:4px;font-size:.9em;font-weight:500}
 
@@ -258,7 +259,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <p class="promise">Every bonus course, yours for life. <em>For the first time ever.</em></p>
       <p class="sub">Yearly memberships from $59 a year, plus every bonus course for life at $37. Black Friday through Cyber Monday only.</p>
       <a class="btn" href="#price">See the offers</a>
-      <p class="dates">Four days only: November 27 to 30. Ends Monday at 11:59pm Pacific.</p>
+      <p class="dates">The Witchy Wonderland Sale ended Monday, November 30.</p>
     </div>
   </div>
   <div class="garland wrap" aria-hidden="true"><i class="flake sm">❄</i><i class="flake">❄</i><i class="flake lg">❄</i><i class="flake">❄</i><i class="flake sm">❄</i></div>
@@ -435,7 +436,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         </ul>
         <div class="amt">$59</div>
         <div class="after">Billed yearly, renews at $59. Regularly $84 a year at $7 a month. Cancel anytime.</div>
-        <a class="btn" href="https://buy.stripe.com/bJeeVe15ifhZ0eeatqfnO0s">Get the HPTS Yearly Membership</a>
+        <span class="btn ended" aria-disabled="true">This sale has ended</span>
       </div>
       <div class="opt tmc">
         <span class="who">Practice and certify</span>
@@ -451,7 +452,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         </ul>
         <div class="amt">$247</div>
         <div class="after">Billed yearly, renews at $247. Regularly $324 a year at $27 a month. Cancel anytime.</div>
-        <a class="btn" href="https://buy.stripe.com/cNi6oIcO02vde54bxufnO0t">Get the TMC Yearly Membership</a>
+        <span class="btn ended" aria-disabled="true">This sale has ended</span>
       </div>
       <div class="opt mim">
         <span class="who">Everything</span>
@@ -467,7 +468,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
         </ul>
         <div class="amt">$444</div>
         <div class="after">One payment for 12 months. Total value $3,230. Regularly $555 for the year, or $708 at $59 a month. The MIM core content is yours for life.</div>
-        <a class="btn" href="https://buy.stripe.com/8x26oI4hu1r9gdcgROfnO0u">Get the MIM Year Pass</a>
+        <span class="btn ended" aria-disabled="true">This sale has ended</span>
       </div>
     </div>
 
@@ -486,7 +487,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
       <div class="pay">
         <div class="amt">$37</div>
         <div class="after">One payment, yours for life. Regularly $54 at $9 a course. Delivered to your inbox. The collection closes Nov 30. All six courses are also inside the HPTS Yearly Membership.</div>
-        <a class="btn" href="https://buy.stripe.com/bJe4gA9BO1r99OO30YfnO0v">Get the Collection</a>
+        <span class="btn ended" aria-disabled="true">This sale has ended</span>
       </div>
     </div>
   </div>
