@@ -57,13 +57,29 @@ form.signup input[type=email]{flex:1 1 230px;min-width:0;padding:14px 16px;borde
 .msg{width:100%;text-align:center;font-size:14px;min-height:1em}
 .bar .msg{text-align:right;color:var(--cream)}
 
-/* hero */
-.hero{background:linear-gradient(180deg,var(--night),var(--night2));color:var(--cream);padding:44px 0 64px;text-align:center}
-.hero h1{color:var(--cream)}
-.hero .kicker{color:var(--gold)}
-.hero .promise{font:italic 400 clamp(20px,2.6vw,24px)/1.45 var(--display);color:var(--cream);max-width:700px;margin:18px auto 10px}
-.hero .sub{max-width:640px;margin:0 auto 28px;color:#d9cdb4}
-.hero .shot{max-width:760px;margin:0 auto 30px;width:100%;height:auto}
+/* hero: mockup beside the copy, one screen */
+.hero{background:linear-gradient(180deg,var(--night),var(--night2));color:var(--cream);padding:48px 0 60px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero .shot{width:100%;height:auto}
+.hero h1{color:var(--cream);font-size:clamp(32px,4.4vw,48px)}
+.hero .promise{font:italic 400 clamp(19px,2.1vw,22px)/1.45 var(--display);color:var(--gold);margin:14px 0 12px}
+.hero .who{color:#d9cdb4;margin-bottom:6px}
+.hero .date{font:600 13px/1.5 var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero .goodies{list-style:none;border-top:1px solid var(--line);margin:6px 0 22px}
+.hero .goodies li{padding:9px 0 9px 26px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
+.hero .goodies li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+.hero form.signup{justify-content:flex-start;max-width:none}
+.hero .msg{text-align:left;color:var(--cream)}
+.hero .fine{font-size:13px;color:#b8ab92;margin-top:10px}
+body{background:var(--night2)}
+footer{color:var(--gold)!important}
+@media (max-width:820px){
+  .hero{padding:32px 0 44px}
+  .hero .grid{grid-template-columns:1fr;gap:24px}
+  .hero .shot{max-width:460px;margin:0 auto}
+  .hero form.signup{justify-content:center}
+  .hero .msg{text-align:center}
+}
 
 /* story */
 .story p{max-width:680px;margin:0 auto 16px;font-size:18px}
@@ -136,45 +152,29 @@ footer{padding:28px 0 40px;text-align:center;font:600 11px/1.6 var(--label);lett
 </div>
 
 <header class="hero">
-  <div class="wrap">
+  <div class="wrap grid">
     <img class="shot" src="planner.png" width="1100" height="800" alt="The 2027 Tarot Planner: new moon, full moon, weekly and monthly pages, the 2027 moon calendar, 196 pages">
-    <div class="kicker">For tarot readers who want to plan 2027 using both tarot and astrology</div>
-    <div class="rule"></div>
-    <h1>Plan Your 2027 With Tarot and Astrology</h1>
-    <p class="promise">Use tarot and astrology to grow through 2027, with a daily planner practice that keeps you accountable all year.</p>
-    <p class="sub">A free live workshop with me, Sunny Sink, founder of High Priestess Tarot School. Saturday, December 12, at 1pm Pacific, live on YouTube. Save your free seat, and your 2027 Digital Tarot Planner comes with it.</p>
-    <a class="btn" href="#join">Save my seat</a>
+    <div>
+      <h1>Plan Your 2027 With Tarot and Astrology</h1>
+      <p class="promise">Use tarot and astrology to grow through 2027, with a daily planner practice that keeps you accountable all year.</p>
+      <p class="who">For tarot readers who want to plan 2027 using both tarot and astrology, with an action plan for daily accountability.</p>
+      <p class="date">Free live workshop with Sunny · Saturday, December 12 · 1pm Pacific</p>
+      <ul class="goodies">
+        <li>How to use your tarot planner in a few minutes a day</li>
+        <li>How to use your daily pulls for personal growth, with my 225 Power Questions</li>
+        <li>The four phases of the moon, and the best time to create, launch, rest and reflect</li>
+        <li>How to read each day's energy and choose what to focus on</li>
+        <li>Your free 2027 Digital Tarot Planner today, and the replay if you can't make it live</li>
+      </ul>
+      <form class="signup" novalidate>
+        <input type="email" name="email" placeholder="Your email address" autocomplete="email" required aria-label="Your email address">
+        <button class="btn" type="submit">Save my seat</button>
+        <div class="msg" aria-live="polite"></div>
+      </form>
+      <p class="fine">You'll get the planner, your workshop link and reminders from High Priestess Tarot School. Unsubscribe anytime.</p>
+    </div>
   </div>
 </header>
-
-<section class="center" id="join">
-  <div class="wrap">
-    <div class="kicker">What you get</div>
-    <div class="rule"></div>
-    <h2>When you save your seat, you get:</h2>
-    <div class="gifts">
-      <ul class="goodies">
-        <li>The live workshop, Plan Your 2027 With Tarot and Astrology, Saturday December 12, 1pm Pacific (4pm Eastern) on YouTube</li>
-        <li>The 2027 Digital Tarot Planner, all 196 pages, in your inbox today: a Year Ahead tarot spread, dated monthly calendars with every moon phase, a new and full moon tarot spread for every moon of 2027, and weekly pages with a card of the week and space for your daily pulls</li>
-        <li>Bonus December 2026 planner pages, so you can start right now</li>
-        <li>My 225 Power Questions, given out at the workshop</li>
-        <li>The replay, if you can't make it live</li>
-      </ul>
-    </div>
-    <p><strong>All of it is free.</strong></p>
-    <div class="count" aria-label="Time until the workshop starts">
-      <div><b data-u="d">00</b><span>Days</span></div>
-      <div><b data-u="h">00</b><span>Hours</span></div>
-      <div><b data-u="m">00</b><span>Minutes</span></div>
-      <div><b data-u="s">00</b><span>Seconds</span></div>
-    </div>
-    <form class="signup" novalidate style="margin:0 auto">
-      <input type="email" name="email" placeholder="Your email address" autocomplete="email" required aria-label="Your email address">
-      <button class="btn" type="submit">Save my seat</button>
-      <div class="msg" aria-live="polite"></div>
-    </form>
-  </div>
-</section>
 
 <footer>High Priestess Tarot School · Sunny Sink</footer>
 
@@ -197,14 +197,6 @@ document.querySelectorAll("form.signup").forEach(function (f) {
       .catch(function () { btn.disabled = false; msg.textContent = "Something went wrong. Please try again."; });
   });
 });
-// Countdown to Saturday, December 12, 2026, 1pm Pacific (PST, UTC-8)
-var start = new Date("2026-12-12T13:00:00-08:00").getTime();
-function tick() {
-  var left = Math.max(0, start - Date.now()), s = Math.floor(left / 1000);
-  var v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
-  document.querySelectorAll(".count b").forEach(function (b) { b.textContent = String(v[b.dataset.u]).padStart(2, "0"); });
-}
-tick(); setInterval(tick, 1000);
 </script>
 </body>
 </html>
