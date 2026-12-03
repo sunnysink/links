@@ -10,21 +10,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Lora:wght@400;600&family=Josefin+Sans:wght@600&display=swap">
 <style>
-:root{--night:#0f1620;--ivory:#fbf7f0;--cream:#f3e6cc;--gold:#c9a063;--bronze:#9a6b33;--ink:#26303d;--line:rgba(201,160,99,.5)}
+:root{--night:#0f1620;--night2:#1a2332;--cream:#f3e6cc;--soft:#d9cdb4;--gold:#c9a063;--line:rgba(201,160,99,.5)}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--ivory);color:var(--ink);font:17px/1.65 'Lora',Georgia,serif;text-align:center}
+html{background:var(--night2)}
+body{background:linear-gradient(180deg,var(--night),var(--night2));min-height:100vh;color:var(--cream);font:17px/1.65 'Lora',Georgia,serif;text-align:center}
 .wrap{max-width:640px;margin:0 auto;padding:44px 20px 56px}
-.kicker{font:600 13px/1.4 'Josefin Sans',system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--bronze)}
-h1{font:400 clamp(44px,9vw,64px)/1.1 'Playfair Display',Georgia,serif;color:var(--night);margin:8px 0}
-h2{font:400 clamp(24px,4.6vw,30px)/1.2 'Playfair Display',Georgia,serif;color:var(--night);margin-bottom:10px}
-p{margin:0 auto 14px}
-.step{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:26px 22px;margin:24px 0}
+.kicker{font:600 13px/1.4 'Josefin Sans',system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{font:400 clamp(44px,9vw,64px)/1.1 'Playfair Display',Georgia,serif;color:var(--cream);margin:8px 0}
+h2{font:400 clamp(24px,4.6vw,30px)/1.2 'Playfair Display',Georgia,serif;color:var(--gold);margin-bottom:10px}
+p{margin:0 auto 14px;color:var(--soft)}
+.step{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:26px 22px;margin:24px 0}
 .btn{display:inline-block;background:var(--gold);color:var(--night);font:600 14px/1 'Josefin Sans',system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:17px 26px;border-radius:6px;text-decoration:none;margin-top:8px}
 .btn:hover{background:#d8b47a}
-.btn.quiet{background:transparent;border:1.5px solid var(--gold);color:var(--night)}
+.btn.quiet{background:transparent;border:1.5px solid var(--gold);color:var(--cream)}
 .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:6px}
-.small{font-size:14px;margin-top:14px;color:var(--bronze)}
-footer{font:600 11px/1.6 'Josefin Sans',system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--bronze);padding-bottom:36px}
+.small{font-size:14px;margin-top:14px;color:var(--soft)}
+footer{font:600 11px/1.6 'Josefin Sans',system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);padding-bottom:36px}
 </style>
 </head>
 <body>
